@@ -1,16 +1,15 @@
-## Hi there 👋
+# Merhaba, ben Adem 👋
 
-<!--
-**adembilisim34/adembilisim34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ben **12-B** sınıfı **Bilişim Teknolojileri** öğrencisiyim. Yazılım geliştirme, web teknolojileri ve yeni araçlar keşfetmek üzerine kendimi geliştiriyorum.
 
-Here are some ideas to get you started:
+### 🚀 Neler Yapıyorum?
+- 🏫 Bilişim Teknolojileri alanında eğitimime devam ediyorum (12-B).
+- 💻 Okul projeleri ve kişisel çalışmalar geliştiriyorum.
+- 📚 Yeni programlama dilleri ve teknolojiler öğreniyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Kullandığım Teknolojiler & Araçlar
+- **Diller:** HTML, CSS, JavaScript, Python, C#
+- **Araçlar:** VS Code, Git, GitHub
+
+### 📫 Bana Ulaşın
+- **GitHub:** [github.com/adembilisim34](https://github.com/adembilisim34)
